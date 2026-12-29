@@ -1,0 +1,6 @@
+{
+  "name": "supermall",
+  "description": "Vue 2 supermall project cloned cleanly from tianqueyf/supermall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
